@@ -592,7 +592,7 @@ def _page(title, active, body, desc=""):
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta name="twitter:card" content="summary_large_image">
-<style>{BASE_CSS}</style>
+<style>{BASE_CSS}</style><meta name="google-site-verification" content="3ZkASbUkaqR8DZVfCnQ9LX0C3vtWQjgTukFl5CofiGY" />
 </head>
 <body>
 {_nav(active)}
@@ -926,7 +926,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<title>Tanzania Tourism AI</title>
+<title>Tanzania Tourism AI</title><meta name="google-site-verification" content="3ZkASbUkaqR8DZVfCnQ9LX0C3vtWQjgTukFl5CofiGY" />
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
 :root{--bg:#fff;--bg2:#f7f9fb;--bg3:#eef2f5;--bg4:#e2e8ed;
